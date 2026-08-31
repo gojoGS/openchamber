@@ -8,6 +8,9 @@ type ShortcutConfig = {
   /** The binding is a bare-modifier chord prefix (completed by another key);
       conflict resolution compares its prefix rather than a full combo. */
   prefixStyle?: true;
+  /** The action dispatches from a single keydown (for example the chat
+      composer), so it cannot sequence; the recorder accepts one chord. */
+  singleChord?: true;
 } & (
   | { customizable: false }
   | {
@@ -42,12 +45,14 @@ const SHORTCUT_GROUPS = {
       id: 'send_message',
       defaultBinding: 'enter',
       customizable: true,
+      singleChord: true,
       settingsLabelKey: 'settings.openchamber.keyboardShortcuts.action.send_message.label',
     },
     {
       id: 'insert_newline',
       defaultBinding: 'shift+enter',
       customizable: true,
+      singleChord: true,
       settingsLabelKey: 'settings.openchamber.keyboardShortcuts.action.insert_newline.label',
     },
     {

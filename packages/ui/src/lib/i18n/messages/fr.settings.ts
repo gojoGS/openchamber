@@ -1063,6 +1063,7 @@ export const settingsDict = {
   'settings.openchamber.keyboardShortcuts.actions.confirm': 'Confirmer',
   'settings.openchamber.keyboardShortcuts.dialog.title': 'Modifier {action}',
   'settings.openchamber.keyboardShortcuts.dialog.instructions': 'Appuyez sur deux combinaisons de touches au maximum, avec trois touches au plus chacune. Après la première, attendez jusqu’à 3 secondes une seconde combinaison. Utilisez Confirmer pour appliquer ou Annuler pour abandonner. Retour arrière supprime la dernière.',
+  'settings.openchamber.keyboardShortcuts.dialog.instructions.single': 'Appuyez sur une combinaison de touches, puis utilisez Confirmer pour appliquer ou Annuler pour abandonner. Retour arrière supprime la dernière touche.',
   'settings.openchamber.keyboardShortcuts.dialog.firstChord': 'Première combinaison',
   'settings.openchamber.keyboardShortcuts.dialog.secondChord': 'Deuxième combinaison',
   'settings.openchamber.keyboardShortcuts.dialog.recording': 'Appuyez sur les touches…',

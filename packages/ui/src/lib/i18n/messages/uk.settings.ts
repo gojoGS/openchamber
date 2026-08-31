@@ -1145,6 +1145,7 @@ export const settingsDict = {
   "settings.openchamber.keyboardShortcuts.actions.confirm": "Підтвердити",
   "settings.openchamber.keyboardShortcuts.dialog.title": "Редагувати {action}",
   "settings.openchamber.keyboardShortcuts.dialog.instructions": "Натисніть до двох комбінацій клавіш, не більше трьох клавіш у кожній. Після першої зачекайте до 3 секунд на другу комбінацію. Виберіть Підтвердити, щоб застосувати, або Скасувати, щоб відхилити. Backspace видаляє останню.",
+  "settings.openchamber.keyboardShortcuts.dialog.instructions.single": "Натисніть одну комбінацію клавіш, потім виберіть Підтвердити, щоб застосувати, або Скасувати, щоб відхилити. Backspace видаляє останню.",
   "settings.openchamber.keyboardShortcuts.dialog.firstChord": "Перша комбінація",
   "settings.openchamber.keyboardShortcuts.dialog.secondChord": "Друга комбінація",
   "settings.openchamber.keyboardShortcuts.dialog.recording": "Натисніть клавіші…",

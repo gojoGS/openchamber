@@ -1742,6 +1742,14 @@ const ChatInputComponent: React.FC<ChatInputProps> = ({
         const isModifierSend = sendIsBare && (e.ctrlKey || e.metaKey)
             && keyToShortcutToken(resolveShortcutEventKey(e)) === keyToShortcutToken(sendChord?.key ?? '');
         const isNewlineBinding = eventMatchesShortcut(e, insertNewlineShortcut);
+        // The editor inserts and indents for Enter and Shift+Enter natively;
+        // modifier variants (for example Ctrl/Cmd+Enter) have no CodeMirror
+        // binding, so the insert-newline binding inserts explicitly there.
+        const newlineChord = parseShortcut(insertNewlineShortcut)?.chords[0];
+        const nativeNewlineBinding = newlineChord?.key === 'enter'
+            && !newlineChord.modifiers.has('mod')
+            && !newlineChord.modifiers.has('ctrl')
+            && !newlineChord.modifiers.has('alt');
 
         if ((isSendBinding || isModifierSend) && !isNewlineBinding) {
             e.preventDefault();
@@ -1766,8 +1774,11 @@ const ChatInputComponent: React.FC<ChatInputProps> = ({
                     handleSubmit({ delivery: 'steer' });
                 }
             }
+        } else if (isNewlineBinding && !nativeNewlineBinding) {
+            e.preventDefault();
+            insertTextAtSelection('\n');
         }
-        // Any other Enter — including the insert-newline binding — falls
+        // Any other Enter, including the native insert-newline binding, falls
         // through to the editor, which inserts the newline.
     };
 

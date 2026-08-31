@@ -1115,6 +1115,7 @@ export const settingsDict = {
   'settings.openchamber.keyboardShortcuts.actions.confirm': 'Bestätigen',
   'settings.openchamber.keyboardShortcuts.dialog.title': '{action} bearbeiten',
   'settings.openchamber.keyboardShortcuts.dialog.instructions': 'Drücken Sie bis zu zwei Tastenkombinationen mit jeweils höchstens drei Tasten. Warten Sie nach der ersten bis zu 3 Sekunden auf eine zweite Kombination. Wählen Sie Bestätigen zum Anwenden oder Abbrechen zum Verwerfen. Mit der Rücktaste entfernen Sie die letzte.',
+  'settings.openchamber.keyboardShortcuts.dialog.instructions.single': 'Drücken Sie eine Tastenkombination, dann Bestätigen zum Anwenden oder Abbrechen zum Verwerfen. Mit der Rücktaste entfernen Sie die letzte Taste.',
   'settings.openchamber.keyboardShortcuts.dialog.firstChord': 'Erste Kombination',
   'settings.openchamber.keyboardShortcuts.dialog.secondChord': 'Zweite Kombination',
   'settings.openchamber.keyboardShortcuts.dialog.recording': 'Tasten drücken…',

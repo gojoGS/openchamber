@@ -54,10 +54,12 @@ describe('shortcut schema', () => {
     expect(sendMessage?.category).toBe('session');
     expect(sendMessage?.defaultBinding).toBe('enter');
     expect(sendMessage?.customizable).toBe(true);
+    expect(sendMessage?.singleChord).toBe(true);
     const insertNewline = getShortcutAction('insert_newline');
     expect(insertNewline?.category).toBe('session');
     expect(insertNewline?.defaultBinding).toBe('shift+enter');
     expect(insertNewline?.customizable).toBe(true);
+    expect(insertNewline?.singleChord).toBe(true);
     // The pair must not overlap: one Enter presses sends, the other newline.
     expect(getShortcutBindingConflicts('send_message', 'enter')).toEqual([]);
     expect(getShortcutBindingConflicts('insert_newline', 'shift+enter')).toEqual([]);

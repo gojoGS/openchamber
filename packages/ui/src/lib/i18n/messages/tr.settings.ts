@@ -2204,6 +2204,7 @@ export const settingsDict = {
   'settings.openchamber.keyboardShortcuts.actions.confirm': 'Onayla',
   'settings.openchamber.keyboardShortcuts.dialog.title': '{action} düzenle',
   'settings.openchamber.keyboardShortcuts.dialog.instructions': 'En fazla iki tuş bileşimine basın, her birinde en fazla üç tuş. İlkinden sonra ikinci bileşim için en fazla 3 saniye bekleyin; tek bileşim için boş bırakın.',
+  'settings.openchamber.keyboardShortcuts.dialog.instructions.single': 'Tek bir tuş bileşimine basın, ardından uygulamak için Onayla, vazgeçmek için İptal kullanın. Geri Al son bileşimi kaldırır.',
   'settings.openchamber.keyboardShortcuts.dialog.firstChord': 'İlk bileşim',
   'settings.openchamber.keyboardShortcuts.dialog.secondChord': 'İkinci bileşim',
   'settings.openchamber.keyboardShortcuts.dialog.recording': 'Tuşlara basın…',

@@ -49,6 +49,16 @@ describe('ShortcutRecordingDialog recording state', () => {
     expect(fourKeys.chords).toEqual(['mod+k']);
   });
 
+  test('settles on the first chord for single-chord actions', () => {
+    const first = updateShortcutRecordingState(emptyState, keyEvent('s', { ctrlKey: true }), 'keydown', 1);
+    const second = updateShortcutRecordingState(first, keyEvent('p'), 'keydown', 1);
+    expect(first.chords).toEqual(['mod+s']);
+    expect(first.settled).toBe(true);
+    // A later key replaces the recorded chord and settles immediately again.
+    expect(second.chords).toEqual(['p']);
+    expect(second.settled).toBe(true);
+  });
+
   test('ignores repeat and IME events', () => {
     expect(updateShortcutRecordingState(emptyState, { ...keyEvent('k', { ctrlKey: true }), repeat: true }, 'keydown')).toEqual(emptyState);
     expect(updateShortcutRecordingState(emptyState, { ...keyEvent('k', { ctrlKey: true }), isComposing: true }, 'keydown')).toEqual(emptyState);

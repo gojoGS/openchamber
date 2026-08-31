@@ -1145,6 +1145,7 @@ export const settingsDict = {
   "settings.openchamber.keyboardShortcuts.actions.confirm": "Confirmar",
   "settings.openchamber.keyboardShortcuts.dialog.title": "Editar {action}",
   "settings.openchamber.keyboardShortcuts.dialog.instructions": "Pressione até duas combinações de teclas, com no máximo três teclas em cada uma. Após a primeira, aguarde até 3 segundos por uma segunda combinação. Use Confirmar para aplicar ou Cancelar para descartar. Backspace remove a última.",
+  "settings.openchamber.keyboardShortcuts.dialog.instructions.single": "Pressione uma combinação de teclas e use Confirmar para aplicar ou Cancelar para descartar. Backspace remove a última.",
   "settings.openchamber.keyboardShortcuts.dialog.firstChord": "Primeira combinação",
   "settings.openchamber.keyboardShortcuts.dialog.secondChord": "Segunda combinação",
   "settings.openchamber.keyboardShortcuts.dialog.recording": "Pressione as teclas…",

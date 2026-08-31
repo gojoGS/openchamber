@@ -11,7 +11,7 @@ import { SHORTCUT_SCHEMA } from './config';
 
 export { SHORTCUT_SCHEMA } from './config';
 
-export type ShortcutAction = (typeof SHORTCUT_SCHEMA)[number];
+export type ShortcutAction = (typeof SHORTCUT_SCHEMA)[number] & { singleChord?: true };
 export type ShortcutActionId = ShortcutAction['id'];
 export type ShortcutCategory = ShortcutAction['category'];
 export type CustomizableShortcutAction = Extract<ShortcutAction, { customizable: true }>;

@@ -1178,6 +1178,7 @@ export const settingsDict = {
   'settings.openchamber.keyboardShortcuts.actions.confirm': '確認',
   'settings.openchamber.keyboardShortcuts.dialog.title': '{action} を編集',
   'settings.openchamber.keyboardShortcuts.dialog.instructions': 'キーの組み合わせを最大2つ入力でき、各組み合わせは最大3キーです。最初の組み合わせの後、2つ目の組み合わせを最大3秒待ちます。適用するには確認、破棄するにはキャンセルを選択してください。Backspace で最後の組み合わせを削除します。',
+  'settings.openchamber.keyboardShortcuts.dialog.instructions.single': 'キーの組み合わせを1つ入力し、適用するには確認、破棄するにはキャンセルを選択してください。Backspace で最後の組み合わせを削除します。',
   'settings.openchamber.keyboardShortcuts.dialog.firstChord': '最初の組み合わせ',
   'settings.openchamber.keyboardShortcuts.dialog.secondChord': '2番目の組み合わせ',
   'settings.openchamber.keyboardShortcuts.dialog.recording': 'キーを押してください…',
